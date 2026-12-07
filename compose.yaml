@@ -1,0 +1,9 @@
+services:
+  bridge:
+    build:
+      context: .
+    env_file:
+      - .env
+    ports:
+      - "8083:8000"
+    restart: unless-stopped
