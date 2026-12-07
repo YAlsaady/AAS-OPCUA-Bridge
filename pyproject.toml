@@ -15,5 +15,8 @@ dependencies = [
     "uvicorn[standard]>=0.30,<1",
 ]
 
+[project.scripts]
+aas-opcua-bridge = "aas_opcua_bridge.main:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
