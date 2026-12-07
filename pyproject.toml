@@ -17,6 +17,7 @@ dependencies = [
 
 [project.scripts]
 aas-opcua-bridge = "aas_opcua_bridge.main:main"
+aas-opcua-bridge-check = "aas_opcua_bridge.diagnostics:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
